@@ -1,1 +1,2 @@
 Hello from Olive!
+This is a new line.
